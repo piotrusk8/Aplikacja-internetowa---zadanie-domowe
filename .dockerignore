@@ -1,0 +1,6 @@
+**/node_modules
+ui/build
+api/movies.db
+api/__pycache__
+**/.git
+**/.DS_Store
